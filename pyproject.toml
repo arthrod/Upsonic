@@ -12,7 +12,7 @@ dependencies = [
     "rich>=13.9.4",
     "sentry-sdk[opentelemetry]>=2.19.2",
     "toml>=0.10.2",
-    "uv>=0.5.20",
+    "uv>=0.11.15",
     "mcp[cli]==1.9.4",
     "pydantic-ai==0.3.2",
     "python-dotenv>=1.0.1",
