@@ -22,7 +22,7 @@ dependencies = [
     "botocore>=1.35.99",
     "google>=3.0.0",
     "markitdown[all]==0.0.1",
-    "python-multipart>=0.0.20",
+    "python-multipart>=0.0.31",
     "requests>=2.32.3",
     "duckduckgo-search>=7.3.1",
     "nest-asyncio>=1.6.0",
